@@ -1,0 +1,224 @@
+<!DOCTYPE HTML>
+<!--
+	Heavily based on Hyperspace by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Data Frog Central Wiki</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="icon" href="../images/icon.png" type="image/png"> <!-- Favicon -->
+		<link rel="stylesheet" href="../assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="../assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Header -->
+			<header id="header">
+				<a href="wiki.html" class="title">Data Frog Central Wiki</a>
+				<nav>
+					<ul>
+						<li><a href="../wiki.html">Home</a></li>
+						<li><a href="phobos.html">Phobos</a></li>
+					</ul>
+				</nav>
+			</header>
+
+		<!-- Intro -->
+			<div id="intro">
+				<!-- Libretro -->
+					<section id="libretro" class="wrapper fullscreen fade-up">
+						<div class="inner">
+							<h1 class="major">Libretro Cores</h1>
+							<p>Most of what we use are Libretro cores (or modified Libretro cores), the answer to most questions reside in the Libretro Docs, this table is mostly supplemental information.<br>
+								In general this is the default configuration, you can change it in the cfw/assets/frogui/console_mappings.opt file.<br>
+								Normally the best core to use is the standard one and only use Fast/P-Fast/Extra/P-Extra when needed/wanted.</p>
+							<table>
+								<thead>
+									<tr>
+										<th>Core Filename</th>
+										<th>Default Folders</th>
+										<th>Config File</th>
+										<th>Libretro Docs</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>QuickNES</td>
+										<td>NES, Famicom</td>
+										<td>QuickNES.opt</td>
+										<td><a href="https://docs.libretro.com/library/quicknes/">QuickNES Docs</a></td>
+									</tr>
+									<tr>
+										<td>QuickNES-P</td>
+										<td>NES (Fast), Famicom (Fast)</td>
+										<td>QuickNES.opt</td>
+										<td><a href="https://github.com/tzubertowski/QuickNES_Core">QuickNES-P Source</a></td>
+									</tr>
+									<tr>
+										<td>FCEUmm</td>
+										<td>NES (Extra), Famicom Disk System</td>
+										<td>FCEUmm.opt</td>
+										<td><a href="https://docs.libretro.com/library/fceumm/">FCEUmm Docs</a></td>
+									</tr>
+									<tr>
+										<td>Snes9x 2005</td>
+										<td>SNES, Super Famicom</td>
+										<td>Snes9x 2005.opt</td>
+										<td><a href="https://docs.libretro.com/library/snes9x_2005/">Snes9x 2005 Docs</a></td>
+									</tr>
+									<tr>
+										<td>Snes9x 2002</td>
+										<td>SNES (Fast), Super Famicom (Fast)</td>
+										<td>Snes9x 2002.opt</td>
+										<td><a href="https://docs.libretro.com/library/snes9x_2002/">Snes9x 2002 Docs</a></td>
+									</tr>
+									<tr>
+										<td>Snes9x-P 2005</td>
+										<td>SNES (P-Fast), Super Famicom (P-Fast)</td>
+										<td>Snes9x 2005.opt</td>
+										<td><a href="https://github.com/tzubertowski/snes9x2005">Snes9x-P 2005 ReadMe</a></td>
+									</tr>
+									<tr>
+										<td>Snes9x-P 2002</td>
+										<td>SNES (P-Extra), Super Famicom (P-Extra)</td>
+										<td>Snes9x 2002.opt</td>
+										<td><a href="https://github.com/tzubertowski/snes9x2002">Snes9x-P 2002 ReadMe</a></td>
+									</tr>
+									<tr>
+										<td>Gambatte</td>
+										<td>Game Boy, Game Boy Color</td>
+										<td>Gambatte.opt</td>
+										<td><a href="https://docs.libretro.com/library/gambatte/">Gambatte Docs</a></td>
+									</tr>
+									<tr>
+										<td>Gambatte-P</td>
+										<td>Game Boy (Fast), Game Boy Color (Fast)</td>
+										<td>Gambatte.opt</td>
+										<td><a href="https://github.com/tzubertowski/libretro-gambatte">Gambatte-P Source</a></td>
+									</tr>
+									<tr>
+										<td>TGB Dual</td>
+										<td>Game Boy (2P), Game Boy Color (2P)</td>
+										<td>TGB Dual.opt</td>
+										<td><a href="https://docs.libretro.com/library/tgb_dual/">TGB Dual Docs</a></td>
+									</tr>
+									<tr>
+										<td>gpSP-C</td>
+										<td>Game Boy Advance, GBA</td>
+										<td>gpSP-C.opt</td>
+										<td><a href="https://github.com/tzubertowski/gpsp_multicore/tree/andy-backports">gpSP-C Source</a></td>
+									</tr>
+									<tr>
+										<td>gpSP</td>
+										<td>Game Boy Advance (Extra), GBA (Extra)</td>
+										<td>gpSP.opt</td>
+										<td><a href="https://docs.libretro.com/library/gpsp/">gpSP Docs</a></td>
+									</tr>
+									<tr>
+										<td>PicoDrive</td>
+										<td>Mega Drive, Mega-CD, Genesis, Sega CD</td>
+										<td>PicoDrive.opt</td>
+										<td><a href="https://docs.libretro.com/library/picodrive/">PicoDrive Docs</a></td>
+									</tr>
+									<tr>
+										<td>Gearsystem</td>
+										<td>Game Gear, Master System, Mark III</td>
+										<td>Gearsystem.opt</td>
+										<td><a href="https://docs.libretro.com/library/gearsystem/">Gearsystem Docs</a></td>
+									</tr>
+									<tr>
+										<td>M2k</td>
+										<td>Mame 2000</td>
+										<td>MAME 2000.opt</td>
+										<td><a href="https://docs.libretro.com/library/mame2000/">MAME 2000 Docs</a></td>
+									</tr>
+									<tr>
+										<td>M2k-N</td>
+										<td>Mame 2000 (Extra)</td>
+										<td>MAME 2000.opt</td>
+										<td><a href="https://github.com/nummacway/libretro-mamenummacwaytausend/wiki">mamenummacwaytausend wiki</a></td>
+									</tr>
+									<tr>
+										<td>PCE-Fast</td>
+										<td>PC Engine</td>
+										<td>Beetle PCE Fast.opt</td>
+										<td><a href="https://docs.libretro.com/library/beetle_pce_fast/">Beetle PCE Fast Docs</a></td>
+									</tr>
+									<tr>
+										<td>2048</td>
+										<td>2048</td>
+										<td>2048.opt</td>
+										<td><a href="https://docs.libretro.com/library/2048/">2048 Docs</a></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+				<!-- Custom -->
+					<section id="custom" class="wrapper fullscreen fade-up">
+						<div class="inner">
+							<h1 class="major">Custom Cores</h1>
+							<p>Theses are custom cores made for SF2000/Multicore along with other SF2000 CFW.<br>
+								This isn't a collection of all cores, just preinstalled ones.</p>
+							<table>
+								<thead>
+									<tr>
+										<th>Core Filename</th>
+										<th>Default Folders</th>
+										<th>Config File</th>
+										<th>Docs</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<td>menu, FrogUI, frogui</td>
+										<td>N/A</td>
+										<td>FrogUI.opt</td>
+										<td><a href="https://github.com/Data-Frog-Central/FrogUI">FrogUI ReadMe</a></td>
+									</tr>
+									<tr>
+										<td>js2000</td>
+										<td>js2000</td>
+										<td>js2000.opt</td>
+										<td><a href="https://github.com/axgdev/js2000">js2000 ReadMe</a></td>
+									</tr>
+									<tr>
+										<td>froggyMP3</td>
+										<td>mp3</td>
+										<td>froggyMP3.opt</td>
+										<td><a href="https://github.com/tzubertowski/froggyMP3">froggyMP3 ReadMe</a></td>
+									</tr>
+									<tr>
+										<td>a0_player</td>
+										<td>videos</td>
+										<td>A ZERO Player.opt</td>
+										<td><a href="https://github.com/angree/sf2000-video-player">a0_player ReadMe</a></td>
+									</tr>
+								</tbody>
+							</table>
+						</div>
+					</section>
+			</div>
+
+		<!-- Footer -->
+			<footer id="footer" class="wrapper alt">
+				<div class="inner">
+					<ul class="menu">
+						<li>&copy; Heavily based on Hyperspace by <a href="http://html5up.net">HTML5 UP</a>. All rights reserved.</li>
+					</ul>
+				</div>
+			</footer>
+
+		<!-- Scripts -->
+			<script src="../assets/js/jquery.min.js"></script>
+			<script src="../assets/js/jquery.scrollex.min.js"></script>
+			<script src="../ssets/js/jquery.scrolly.min.js"></script>
+			<script src="../assets/js/browser.min.js"></script>
+			<script src="../assets/js/breakpoints.min.js"></script>
+			<script src="../assets/js/util.js"></script>
+			<script src="../assets/js/main.js"></script>
+
+	</body>
+</html>
