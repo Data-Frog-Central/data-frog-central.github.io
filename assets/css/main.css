@@ -1833,7 +1833,7 @@ input, select, textarea {
 		transition: border-color 0.2s ease;
 		background-color: transparent;
 		border: solid 1px !important;
-		border-color: rgba(255, 255, 255, 0.15) !important;
+		border-color: rgba(255, 255, 255, 0.50) !important;
 		border-radius: 3em;
 		color: #ffffff !important;
 		cursor: pointer;
@@ -1945,7 +1945,7 @@ input, select, textarea {
 		input[type="button"]:hover,
 		button:hover,
 		.button:hover {
-			border-color: rgba(255, 255, 255, 0.55) !important;
+			border-color: rgba(255, 255, 255, 0.75) !important;
 		}
 
 			input[type="submit"]:hover:after,
@@ -1975,6 +1975,23 @@ input, select, textarea {
 				.button:hover:active:after {
 					opacity: 0.1;
 				}
+
+	.button.icon-label {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.75em;
+	}
+
+	.button img,
+	.button span {
+		line-height: normal;
+	}
+
+	.button img {
+		display: block;
+		flex-shrink: 0;
+	}
 
 /* Features */
 
